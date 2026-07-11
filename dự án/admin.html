@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Upin Cafe - Quản Trị</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="admin-wrapper">
+<aside class="admin-sidebar">
+<div class="admin-logo">
+<i class="fa-solid fa-mug-hot"></i> Upin Cafe
+</div>
+<ul class="admin-menu">
+<li><a href="#" class="admin-tab active" onclick="switchAdminTab(event, 'tab-products')"><i class="fa-solid fa-mug-saucer"></i> Quản Lý Món</a></li>
+<li><a href="#" class="admin-tab" onclick="switchAdminTab(event, 'tab-orders')"><i class="fa-solid fa-receipt"></i> Xem Đơn Hàng</a></li>
+<li><a href="#" class="admin-tab" onclick="switchAdminTab(event, 'tab-bookings')"><i class="fa-solid fa-calendar-check"></i> Xem Lịch Đặt Bàn</a></li>
+</ul>
+</aside>
+
+<main class="admin-content">
+
+<section id="tab-products" class="admin-tab-content">
+<h2 class="section-title">Quản Lý Món</h2>
+<table class="admin-table">
+<thead>
+<tr>
+<th>Tên Món</th>
+<th>Giá Bán</th>
+<th>Thao Tác</th>
+</tr>
+</thead>
+<tbody id="products-body"></tbody>
+</table>
+</section>
+
+<section id="tab-orders" class="admin-tab-content" style="display:none">
+<h2 class="section-title">Danh Sách Đơn Hàng</h2>
+<table class="admin-table">
+<thead>
+<tr>
+<th>Mã Đơn</th>
+<th>Khách Hàng</th>
+<th>Số Điện Thoại</th>
+<th>Tổng Tiền</th>
+<th>Trạng Thái</th>
+</tr>
+</thead>
+<tbody id="orders-body"></tbody>
+</table>
+<p id="orders-empty-message" class="cart-empty-message" style="display:none">Chưa có đơn hàng nào.</p>
+</section>
+
+<section id="tab-bookings" class="admin-tab-content" style="display:none">
+<h2 class="section-title">Danh Sách Đặt Bàn</h2>
+<table class="admin-table">
+<thead>
+<tr>
+<th>Khách Hàng</th>
+<th>Số Điện Thoại</th>
+<th>Ngày Giờ</th>
+<th>Số Khách</th>
+<th>Trạng Thái</th>
+</tr>
+</thead>
+<tbody id="bookings-body"></tbody>
+</table>
+<p id="bookings-empty-message" class="cart-empty-message" style="display:none">Chưa có lượt đặt bàn nào.</p>
+</section>
+
+</main>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
